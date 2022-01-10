@@ -56,7 +56,8 @@ Hit http://IP_ADDRESS:3000/
 ```shell
 sudo apt-get install docker.io
 sudo docker build .
-sudo docker run <HEX OF NEW BUILD>
+export MONGO_URL=mongodb://docker0:27017
+sudo docker run --net=host <HEX OF NEW BUILD>
 ```
 
-I'm currently getting a Mongo error with this.
+Hit http://IP_ADDRESS:3000/
