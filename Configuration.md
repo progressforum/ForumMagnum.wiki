@@ -22,21 +22,21 @@ A setting can be in the root of the object, or nested in the `public` or `privat
 
 * If code is running on the server:
   * If the value of the setting is an object, then the final value of the setting is the union of the public value, private value, root value, and default value (from most to least preferred for individual sub-keys).
-  * If the value of the setting is not an object, then the final value of the setting is the first defined value in the root, private, public, and default.
+  * If the value of the setting is not an object, then the final value is taken from the first place it's found: the root object, private object, public object, and the default value.
   * Note that these are opposite preferences!
 * If the code is running on the client:
-  * The value for the preference is the first defined value in the public and default.
-  * Note that there's no merging of objects.
+  * The value for the preference is taken from the public object, otherwise the default value is used.
+  * Note that there's no merging of objects, and a value in the root object does not seem to be used.
   * These show up in the `window.publicInstanceSettings` object. Not sure how they get there.
 
 # DatabasePublicSetting
 
 (See `publicSettings.ts`)
 
-These settings are stored in the database and are visible to the client. Do not store secrets here. The `databasemetadata` collection is used. The document has two fields: `name`, which has the value `publicSettings`, and `value`, whose value is the object with the settings.
+These settings are stored in the database and are visible to the client. Do not store secrets here. The `databasemetadata` collection is used. The document has two fields: `name`, which has the value `"publicSettings"`; and `value`, whose value is the object with the settings.
 
 # DatabaseServerSetting
 
 (See `databaseSettings.ts`)
 
-These settings are stored in the database and are only visible to the server. The `databasemetadata` collection is used. The document has two fields: `name`, which has the value `serverSettings`, and `value`, whose value is the object with the settings.
+These settings are stored in the database and are only visible to the server. The `databasemetadata` collection is used. The document has two fields: `name`, which has the value `"serverSettings"`; and `value`, whose value is the object with the settings.
