@@ -1,4 +1,4 @@
-Some configuration settings are in the database and some are in a local JSON file. Orthogonally, some are public (visible to the web client) and some are private (visible only to the server).
+Some configuration settings are in the database and some are in a local JSON file. Orthogonally, some are public (visible to the web client) and some are private (visible only to the server). I don't think there's "overriding" of settings: each setting is either searched in the database or in the JSON file.
 
 # PublicInstanceSetting
 
