@@ -27,7 +27,7 @@ A setting can be in the root of the object, or nested in the `public` or `privat
 * If the code is running on the client:
   * The value for the preference is taken from the public object, otherwise the default value is used.
   * Note that there's no merging of objects, and a value in the root object does not seem to be used.
-  * These show up in the `window.publicInstanceSettings` object. Not sure how they get there.
+  * These show up in the `window.publicInstanceSettings` object. They are put there at page rendering time in `apolloServer.ts`.
 
 # DatabasePublicSetting
 
