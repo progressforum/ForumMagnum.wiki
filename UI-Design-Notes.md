@@ -41,7 +41,7 @@ Icons
 
 Logo
 
-- Current consensus is an ascending arrow cut out from a forward looking round table. In design speak, cut out is called negative space. The logo mark is simple and bold. To the right is a left-aligned and capitalized ‘Progress Forum’ broken into two lines and written in Lexend Semibold.
+- Current consensus is an ascending arrow cut out from a forward looking round table. Cut out is called negative space in design speak. Fancy! The logo mark is simple and bold. To the right is a left-aligned and capitalized ‘Progress Forum’ broken into two lines and written in Lexend Semibold.
 - Logo and favicons pack can be found [here](https://progressstudies.slack.com/files/U02GVHR41E2/F031MAGTNDU/progress_forum_-_logo_pack.zip).
 - The pack includes 3 folders - whole logo, logo mark only, and favicon pack.
     - Color versions: Full color on transparent background and white background, and cream on red background.
