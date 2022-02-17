@@ -1,1 +1,1 @@
-Welcome to the ForumMagnum wiki!
+Welcome to the Progress Forum wiki!
