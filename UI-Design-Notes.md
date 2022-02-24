@@ -5,7 +5,7 @@
 
 # Logistics
 
-- Most design related tasks are currently logged in [Linear](https://linear.app/progress-studies/team/PRO/board). They are broken down into bite-size todos for clarity and speed. New tasks and issues will be logged on Github.
+- Most design-related tasks are currently logged in [Linear](https://linear.app/progress-studies/team/PRO/board). They are broken down into bite-size todos for clarity and speed. New tasks and issues will be logged on Github.
 
 # UI Library
 
@@ -17,12 +17,9 @@
 # Color
 
 - LW seems to be mainly composed of greys and a green accent (subdued).
-- For primary color, lusty red - hex: #E54552, hsb: 355, 70, 90, won over kingfisher blue.
-    - Two additional derived tints:
-    - bright red - hex: #FF4D5B, hsb: 355, 70, 100, and
-    - dark red - hex: #CC3D49, hsb: 355, 70, 80, which is used for hyperlink color for better contrast against white background.
-    - I experimented with non-white backgrounds for articles but user-embedded images tend to have white backgrounds. Best to leave article background white to maintain decent looks.
-- Secondary color is currently cream color - hex: #FFFBF2, hsb: 43, 5, 100. This particular tint is used for the logo when on lusty red background. Subtler tints are used to replace greys used on LW.
+- Primary color - lusty red - hex: #D13F4B, hsb: 355, 70, 82.
+- Secondary color - cream - hex: #FFFCF2, hsb: 46, 5, 100. This particular tint is used for the logo when on lusty red background. Subtler tints are used to replace greys used on LW.
+- I experimented with non-white backgrounds for articles but user-embedded images tend to have white backgrounds. Best to leave article background white to maintain decent looks.
 
 # Font
 
@@ -41,7 +38,7 @@
 
 # Logo
 
-- Current consensus is an ascending arrow cut out from a forward looking round table. Cut out is called 'negative space' in design speak. Fancy! The logo mark is simple and bold. To the right is a left-aligned and capitalized ‘Progress Forum’ broken into two lines and written in Lexend Semibold.
+- Current consensus is an ascending arrow cut out from a forward-looking round table. Cut out is called 'negative space' in design speak. Fancy! The logo mark is simple and bold. To the right is a left-aligned and capitalized ‘Progress Forum’ broken into two lines and written in Lexend Semibold.
 - Logo and favicons pack can be found [here](https://progressstudies.slack.com/files/U02GVHR41E2/F031MAGTNDU/progress_forum_-_logo_pack.zip).
 - The pack includes 3 folders - whole logo, logo mark only, and favicon pack.
     - Color versions: Full color on transparent background and white background, and cream on red background.
