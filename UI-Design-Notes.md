@@ -17,7 +17,7 @@
 # Color
 
 - LW seems to be mainly composed of greys and a green accent (subdued).
-- Primary color - lusty red - hex: #D13F4B, hsb: 355, 70, 82. It has good contrast against white and cream below.
+- Primary color - lusty red - hex: #D13F4B, hsb: 355, 70, 82. It has good contrast (WCAG) against white and cream below.
 - Secondary color - cream - hex: #FFFCF2, hsb: 46, 5, 100. This particular tint is used for the logo when on lusty red background. Subtler tints are used to replace greys used on LW.
 - I experimented with non-white backgrounds for articles but user-embedded images tend to have white backgrounds. Best to leave article background white to maintain decent looks.
 
