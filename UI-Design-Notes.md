@@ -1,11 +1,11 @@
 # Scope
 
 - Current consensus is on a new skin - logo, colors, font, icons.
-- For mvp, no changes to layout, or small at max.
+- For mvp, only small changes to the layout.
 
 # Logistics
 
-- Most design-related tasks are currently logged in [Linear](https://linear.app/progress-studies/team/PRO/board). They are broken down into bite-size todos for clarity and speed. New tasks and issues will be logged on Github.
+- Most design-related tasks are currently logged in Github issues. They are broken down into bite-size todos for clarity and speed.
 
 # UI Library
 
@@ -17,18 +17,14 @@
 # Color
 
 - LW seems to be mainly composed of greys and a green accent (subdued).
-- Primary color - lusty red - hex: #D13F4B, hsb: 355, 70, 82. It has good contrast (WCAG) against white and cream below.
+- Primary color - lusty red - hex: #BF3945, hsb: 355, 70, 75. It has good contrast (WCAG) against white and cream below.
 - Secondary color - cream - hex: #FFFCF2, hsb: 46, 5, 100. This particular tint is used for the logo when on lusty red background. Subtler tints are used to replace greys used on LW.
 - I experimented with non-white backgrounds for articles but user-embedded images tend to have white backgrounds. Best to leave article background white to maintain decent looks.
 
 # Font
 
-- Current consensus is [Lexend](https://fonts.google.com/specimen/Lexend).
-- Initially designed for dyslexia, but it’s great for everyone in terms of readability.
-- It’s a beautiful geometric font (in David’s opinion), not dissimilar to Mac’s Avenir / Avenir Next, in principle.
-- Aesthetically, it does have a distinct personality. Most visible in numbers.
-- It doesn't have italics but i tag works ok.
-- The font has a nice informal backstory that you can look up if you’re interested.
+- Serif - Source Serif Pro. Arguably in the top 5 serifs on Google Fonts.
+- Sans-serif - Jost. Essentially updated Futura, an iconic geometric font. It has a distinct personality.
 
 # Icons
 
